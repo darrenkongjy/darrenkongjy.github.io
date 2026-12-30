@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yooca Delivery | Darren Kong</title>
+<meta name="description" content="A repeatable city job: choose an order, collect the parcel, beat the timer and get graded on the result.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav><div class="in"><b>Darren Kong</b><a href="../index.html#work">All work</a><a href="../index.html#contact">Contact</a></div></nav>
+<main class="band"><div class="in">
+  <div class="intro">
+    <div><h1>Yooca Delivery</h1><p class="lead">A repeatable city job: choose an order, collect the parcel, beat the timer and get graded on the result.</p></div>
+    <dl><dt>Game</dt><dd>Yooca</dd><dt>My role</dt><dd>Main developer of the job and its job board</dd><dt>Tools</dt><dd>Unity, C#, REST API, Mirror</dd><dt>Tested</dt><dd>Live orders from the game's backend</dd></dl>
+  </div>
+  <figure class="shot big" data-clip="../media/delivery.mp4"><img src="../art/delivery.svg" alt="A parcel on a route between two city blocks"></figure>
+  <p class="need line">Clip to add as media/delivery.mp4: One delivery cut to 20 or 30 seconds: accept, pick up, run, hand over, result</p>
+  <div class="body">
+    <section><h2>The goal</h2><div><p>Turn a walk across the city into a job with a decision in it. Running gets you there in time, but a fragile parcel suffers for it.</p></div></section>
+    <section><h2>What I built</h2><div><ul><li>The full loop, from browsing orders to grade, pay and tips</li><li>Parcel quality that drops when you sprint, jump or fall</li><li>Litter on the route that can trip you</li><li>Delivery levels that open harder orders, route help and new backpacks</li><li>Customers who greet you, or complain when you are late</li><li>A job board where other developers can add their own job as a data asset</li></ul></div></section>
+    <section><h2>How it works</h2><div><p>One manager moves the job through clear states: browsing, picking up, delivering, completed. The timer, UI, sound, parcel and backpack listen for those changes, so each part can be worked on without touching the others.</p><p>Orders and results go through the backend. The backpack is networked, so other players can see that you are working.</p></div></section>
+  </div>
+  <div class="pics">
+    <div class="need" data-pic="../media/delivery-1.jpg" data-alt="The job board or order list">Screenshot to add as media/delivery-1.jpg:<br>The job board or order list</div>
+    <div class="need" data-pic="../media/delivery-2.jpg" data-alt="The result screen with a good grade">Screenshot to add as media/delivery-2.jpg:<br>The result screen with a good grade</div>
+  </div>
+  <div class="next"><a href="../index.html#work">All work</a><a href="bumper-car.html">Next: Bumper Car</a></div>
+</div></main>
+<script src="../js/main.js"></script>
+</body>
+</html>

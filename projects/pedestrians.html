@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>City pedestrians | Darren Kong</title>
+<meta name="description" content="A walking crowd for an online city. The server moves everyone, so each player sees the same person in the same place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav><div class="in"><b>Darren Kong</b><a href="../index.html#work">All work</a><a href="../index.html#contact">Contact</a></div></nav>
+<main class="band"><div class="in">
+  <div class="intro">
+    <div><h1>City pedestrians</h1><p class="lead">A walking crowd for an online city. The server moves everyone, so each player sees the same person in the same place.</p></div>
+    <dl><dt>Game</dt><dd>Yooca</dd><dt>My role</dt><dd>Co-developer. A teammate wrote the first walking system; I extended it.</dd><dt>Tools</dt><dd>Unity, C#, Mirror</dd><dt>Tested</dt><dd>In the city and on a dedicated server</dd></dl>
+  </div>
+  <figure class="shot big" data-clip="../media/pedestrians.mp4"><img src="../art/pedestrians.svg" alt="People walking past planters, seen from above"></figure>
+  <p class="need line">Clip to add as media/pedestrians.mp4: A busy street, 15 to 20 seconds, with someone stepping around an object</p>
+  <div class="body">
+    <section><h2>The problem</h2><div><p>People walked straight through phone booths and poles. The earlier fix used raycasts and turned the body away from the obstacle, but that also turned the person away from their next route point. Some of them ended up circling it forever.</p></div></section>
+    <section><h2>What I built</h2><div><ul><li>Obstacle avoidance that moves people sideways and leaves their heading alone</li><li>An editor tool that finds obstacles in the city and prepares them for the server</li><li>Street activities, such as sitting or stopping at a spot</li><li>Standing pedestrians, and limits on how many are fully drawn at once</li></ul></div></section>
+    <section><h2>How it works</h2><div><p>Each obstacle is stored once as a circle on a simple grid. A pedestrian looks only at the grid cells around them, works out how far they would overlap a circle ahead, and slides sideways by that much. They keep facing their goal, so they always arrive.</p><p>A limit on the sideways distance keeps them from being pushed onto the road.</p></div></section>
+    <section><h2>What I learned</h2><div><p>It worked in the editor and would have failed online: the server runs without the city's art, so it had no obstacles to avoid. I now copy just the obstacle positions into the server scene. Since then I check early what the server can actually see.</p></div></section>
+  </div>
+  <div class="pics">
+    <div class="need" data-pic="../media/pedestrians-1.jpg" data-alt="One street shot with a good crowd">Screenshot to add as media/pedestrians-1.jpg:<br>One street shot with a good crowd</div>
+    <div class="need" data-pic="../media/pedestrians-2.jpg" data-alt="A pedestrian sitting, chatting or using something">Screenshot to add as media/pedestrians-2.jpg:<br>A pedestrian sitting, chatting or using something</div>
+  </div>
+  <div class="next"><a href="../index.html#work">All work</a><a href="delivery.html">Next: Yooca Delivery</a></div>
+</div></main>
+<script src="../js/main.js"></script>
+</body>
+</html>

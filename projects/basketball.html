@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basketball | Darren Kong</title>
+<meta name="description" content="Two ways to play: a casual court anyone in the city can join, and SlamJam, a timed challenge with a leaderboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav><div class="in"><b>Darren Kong</b><a href="../index.html#work">All work</a><a href="../index.html#contact">Contact</a></div></nav>
+<main class="band"><div class="in">
+  <div class="intro">
+    <div><h1>Basketball</h1><p class="lead">Two ways to play: a casual court anyone in the city can join, and SlamJam, a timed challenge with a leaderboard.</p></div>
+    <dl><dt>Game</dt><dd>Yooca</dd><dt>My role</dt><dd>Main developer</dd><dt>Tools</dt><dd>Unity, C#, Mirror, Cinemachine</dd><dt>Tested</dt><dd>In the city, with bugs from players and QA fixed over time</dd></dl>
+  </div>
+  <figure class="shot big" data-clip="../media/basketball.mp4"><img src="../art/basketball.svg" alt="A basketball flying in an arc to the hoop"></figure>
+  <p class="need line">Clip to add as media/basketball.mp4: Dribble, charge and a perfect shot, then a few seconds of SlamJam</p>
+  <div class="body">
+    <section><h2>The goal</h2><div><p>Make shooting feel fair and dribbling feel natural, while other players watch the same ball.</p></div></section>
+    <section><h2>What I built</h2><div><ul><li>Picking up, dribbling, passing and a charged shot with a perfect zone</li><li>Scoring by distance, with a streak that sets the ring on fire and gets the crowd cheering</li><li>SlamJam: four stages, less time in the later ones, and a score to beat to move on</li><li>Three cameras, ball spin and a leaderboard</li><li>Reactions that bystanders can send during a match</li></ul></div></section>
+    <section><h2>A bug worth telling</h2><div><p>Perfect shots sometimes came out weak. The game read the power bar a moment after the button was released, while the bar was still moving. I now store the power at the instant of release.</p><p>The ball also left from an animated thumb, so every throw began somewhere slightly different. A steady release point made the arc consistent.</p></div></section>
+  </div>
+  <div class="pics">
+    <div class="need" data-pic="../media/basketball-1.jpg" data-alt="The free-play court with players">Screenshot to add as media/basketball-1.jpg:<br>The free-play court with players</div>
+    <div class="need" data-pic="../media/basketball-2.jpg" data-alt="SlamJam during the final stage">Screenshot to add as media/basketball-2.jpg:<br>SlamJam during the final stage</div>
+  </div>
+  <div class="next"><a href="../index.html#work">All work</a><a href="social.html">Next: Social profile and emotes</a></div>
+</div></main>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Darren Kong, Unity developer</title>
+<meta name="description" content="Unity developer working on multiplayer gameplay: city crowds, jobs, minigames and social features.">
+<meta property="og:title" content="Darren Kong, Unity developer">
+<meta property="og:description" content="Multiplayer gameplay in Unity: city crowds, jobs, minigames and social features.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><div class="in"><b>Darren Kong</b><a href="#work">Work</a><a class="opt" href="#how">How I work</a><a href="#games">Games</a><a class="opt" href="#about">About</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+  <div class="say">
+    <h1>Darren Kong Jun Yuen</h1>
+    <p class="role">Unity developer, Kuala Lumpur</p>
+    <p>I build gameplay for Yooca, an online city game: the crowd on the street, the delivery job, the minigames and the ways players greet each other.</p>
+    <div class="row"><a class="btn main" href="#work">See my work</a><a class="btn" href="Darren-Kong-Resume.pdf">Resume</a><a class="btn" href="https://www.linkedin.com/in/darren-kong-jun-yuen-49b3b9210">LinkedIn</a></div>
+  </div>
+  <div class="play">
+    <canvas id="plaza" role="img" aria-label="A crowd seen from above, walking across a plaza and stepping around planters"></canvas>
+    <div class="note"><span>Click to drop a planter. The crowd steps around it.</span><button class="btn small" id="clear">Reset</button></div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="work"><div class="in">
+  <div class="head"><h2>Yooca</h2><p>A multiplayer city game made in Unity by a team. These are the parts I built or had a main hand in, and each page says which.</p></div>
+  <div class="cards">
+    <a class="card wide" href="projects/pedestrians.html"><figure class="shot" data-clip="media/pedestrians.mp4"><img src="art/pedestrians.svg" alt="People walking past planters, seen from above"></figure><div class="txt"><h3>City pedestrians</h3><p class="did">A walking crowd that every player sees in the same place. I worked on its performance, its street activities, and how people step around obstacles without losing their route.</p><p class="tools">Unity, C#, Mirror networking</p></div></a>
+    <a class="card" href="projects/delivery.html"><figure class="shot" data-clip="media/delivery.mp4"><img src="art/delivery.svg" alt="A parcel on a route between two city blocks"></figure><div class="txt"><h3>Yooca Delivery</h3><p class="did">A full job loop: take an order, pick it up, race the timer and keep the parcel in one piece.</p><p class="tools">Unity, C#, REST API, Mirror</p></div></a>
+    <a class="card" href="projects/bumper-car.html"><figure class="shot" data-clip="media/bumper-car.mp4"><img src="art/bumper-car.svg" alt="Two bumper cars about to hit each other"></figure><div class="txt"><h3>Bumper Car</h3><p class="did">A Berjaya Times Square minigame, first against bots, then rebuilt as online player against player.</p><p class="tools">Unity, C#, Mirror, dedicated server</p></div></a>
+    <a class="card" href="projects/basketball.html"><figure class="shot" data-clip="media/basketball.mp4"><img src="art/basketball.svg" alt="A basketball flying in an arc to the hoop"></figure><div class="txt"><h3>Basketball</h3><p class="did">A free-play court in the city, and SlamJam, a four-stage race against the clock.</p><p class="tools">Unity, C#, Mirror, Cinemachine</p></div></a>
+    <a class="card" href="projects/social.html"><figure class="shot" data-clip="media/social.mp4"><img src="art/social.svg" alt="A heart and a gift passing between two players"></figure><div class="txt"><h3>Social profile and emotes</h3><p class="did">Walk up to a player to react, send a gift or tip them. Emotes run from a wheel you can arrange yourself.</p><p class="tools">Unity, C#, Mirror, REST API</p></div></a>
+  </div>
+</div></section>
+
+<section class="band blue" id="how"><div class="in">
+  <div class="head"><h2>How I work with AI and automation</h2><p>I use Claude Code as part of my daily Unity workflow, connected to the tools the project already runs on.</p></div>
+  <div class="steps">
+    <div><h3>Inside the Unity Editor</h3><p>Through the Unity command line, it checks scenes, runs editor scripts and reads compile errors in the open project. Repetitive setup becomes a script I can run again.</p></div>
+    <div><h3>Bots test before I do</h3><p>I write test scenarios for the team's QA bot, which a teammate built. It logs in, walks the city, tries my feature and leaves screenshots and a report.</p></div>
+    <div><h3>From task to API change</h3><p>The team's board is connected too. I can pick up a bug, ask for a backend change and test it on the development server in one flow.</p></div>
+  </div>
+  <p class="mine"><b>What stays with me:</b> the design choices, reviewing the changes, playing the result, and deciding what goes into the game.</p>
+</div></section>
+
+<section class="band" id="games"><div class="in">
+  <div class="head"><h2>University games</h2><p>Made during my game development degree. I led the team on all three of these.</p></div>
+  <div class="games">
+    <div><h3>Echoes Across Time</h3><p class="meta">3D action-adventure, PC. Final year project, team of 4</p><p>The scene-switching character mechanic, puzzle levels, dialogue, inventory and quest systems, visual effects and cutscenes.</p><p class="meta">Unity, C#</p></div>
+    <div><h3>Dig To Live</h3><p class="meta">2D top-down survival, PC. Team of 3</p><p>Character movement, attacks and abilities, and level design.</p><p class="meta">Unity, C#, SQL, PHP</p></div>
+    <div><h3>Marble Race Mania</h3><p class="meta">3D party racing, mobile. Team of 3</p><p>Mobile input, racing tracks, moving obstacles, the main menu and UI.</p><p class="meta">Unity, C#</p></div>
+  </div>
+  <ul class="more">
+    <li><b>Destiny Rider</b><span>3D parkour puzzle game, PC</span><span>Unreal</span></li>
+    <li><b>Isekai Seasons</b><span>First-person shooter mini game, PC</span><span>Unity</span></li>
+    <li><b>Escape The Plague</b><span>3D puzzle simulation, PC</span><span>Unity</span></li>
+    <li><b>Till U Melt</b><span>2D platform fighter, PC</span><span>Unity</span></li>
+    <li><b>Nyakour</b><span>2D survival side-scroller, mobile</span><span>Unity</span></li>
+    <li><b>ChicKunRun</b><span>Endless side-scroller, PC</span><span>OpenGL</span></li>
+    <li><b>Hall of Survival</b><span>Party survival tabletop game, PC</span><span>Tabletop Simulator</span></li>
+  </ul>
+</div></section>
+
+<section class="band tint" id="about"><div class="in two">
+  <div class="stack">
+    <h2>Experience</h2>
+    <div><h3>Unity Developer, Yooca</h3><p class="meta">2025 to now</p><p>Gameplay, networking and UI for a live multiplayer city game, working with other programmers, artists and a backend.</p></div>
+    <div><h3>Unity Developer (intern), Teczo Sdn Bhd</h3><p class="meta">January to March 2024, Kuala Lumpur</p><ul><li>Multiplayer VR spaces for headset, PC and mobile, with Unity Netcode and Photon Fusion</li><li>A VR oil rig (underwater effects, quizzes) and a VR power plant tour (challenges, trivia)</li><li>A full-body VR rig with IK, and PC and VR lobbies in Photon PUN2</li><li>AR greeting cards for Thaipusam and Chinese New Year</li></ul></div>
+  </div>
+  <div class="stack">
+    <div><h3>Skills</h3><p><b>Every day:</b> Unity, C#, Mirror networking, UI, REST APIs, Git</p><p><b>Also used:</b> FMOD, Cinemachine, Photon, Unreal, C++, VR and AR</p></div>
+    <div><h3>Education</h3><p><b>BSc Game Development</b><br>Universiti Tunku Abdul Rahman, 2021 to 2024<br>CGPA 3.62, President's List once, Dean's List three times</p><p><b>Mechatronics Engineering studies</b><br>Zhejiang University, 2018 to 2020</p></div>
+    <div><h3>Languages</h3><p>English, Chinese, Malay</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in">
+  <h2>Get in touch</h2>
+  <p>Email is the quickest way to reach me: <a href="mailto:darrenkongjy@gmail.com">darrenkongjy@gmail.com</a></p>
+  <div class="row"><a class="btn" href="mailto:darrenkongjy@gmail.com">Send an email</a><a class="btn" href="Darren-Kong-Resume.pdf">Resume</a><a class="btn" href="https://www.linkedin.com/in/darren-kong-jun-yuen-49b3b9210">LinkedIn</a></div>
+</div></footer>
+<script src="js/main.js"></script>
+<script src="js/plaza.js"></script>
+</body>
+</html>

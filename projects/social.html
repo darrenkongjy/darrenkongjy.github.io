@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social profile and emotes | Darren Kong</title>
+<meta name="description" content="Small ways for strangers in a city to notice each other: a reaction, a gift, a tip or a dance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav><div class="in"><b>Darren Kong</b><a href="../index.html#work">All work</a><a href="../index.html#contact">Contact</a></div></nav>
+<main class="band"><div class="in">
+  <div class="intro">
+    <div><h1>Social profile and emotes</h1><p class="lead">Small ways for strangers in a city to notice each other: a reaction, a gift, a tip or a dance.</p></div>
+    <dl><dt>Game</dt><dd>Yooca</dd><dt>My role</dt><dd>Main developer of the profile card, emote wheel and emote teacher, building on a teammate's emote controller</dd><dt>Tools</dt><dd>Unity, C#, Mirror, REST API</dd><dt>Tested</dt><dd>Between players in the city</dd></dl>
+  </div>
+  <figure class="shot big" data-clip="../media/social.mp4"><img src="../art/social.svg" alt="A heart and a gift passing between two players"></figure>
+  <p class="need line">Clip to add as media/social.mp4: React to another player, send a gift, then play an emote from the wheel</p>
+  <div class="body">
+    <section><h2>The goal</h2><div><p>Make it easy to do something friendly to another player, and make it obvious to everyone nearby who sent it and who received it.</p></div></section>
+    <section><h2>What I built</h2><div><ul><li>A profile card with level, badges and gifts, opened by walking up to someone</li><li>Emoji reactions, gifts and tips that fly from one player to the other</li><li>An emote wheel with eight slots, arranged by drag and drop</li><li>Quick taps that play a favourite emote without opening the wheel</li><li>A teacher character who shows an emote before you buy it</li></ul></div></section>
+    <section><h2>How it works</h2><div><p>Reactions show at once on your screen while the request goes to the backend. A networked bubble then travels between the two players, so people nearby see it too.</p></div></section>
+    <section><h2>Making emotes feel quick</h2><div><p>The old emotes sat idle for about a second before they began. I moved them to their own animation player, which blends straight into the emote and straight back into walking when you move.</p></div></section>
+  </div>
+  <div class="pics">
+    <div class="need" data-pic="../media/social-1.jpg" data-alt="The profile card">Screenshot to add as media/social-1.jpg:<br>The profile card</div>
+    <div class="need" data-pic="../media/social-2.jpg" data-alt="The emote wheel or the Customize panel">Screenshot to add as media/social-2.jpg:<br>The emote wheel or the Customize panel</div>
+  </div>
+  <div class="next"><a href="../index.html#work">All work</a><a href="pedestrians.html">Next: City pedestrians</a></div>
+</div></main>
+<script src="../js/main.js"></script>
+</body>
+</html>
